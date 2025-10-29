@@ -1,5 +1,5 @@
 {
-  "name": "json-mcp-server",
+  "name": "@iflow-mcp/json-mcp-server",
   "productName": "JSON MCP Server",
   "version": "1.0.6",
   "description": "Fast, easy and reliable JSON MCP Server.",
